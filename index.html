@@ -1,0 +1,769 @@
+<!DOCTYPE html>
+<html lang="en" class="dark" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <!-- google fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cairo:wght@200..1000&family=Tajawal:wght@200;300;400;500;700;800;900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css" />
+    <title>lms | main page</title>
+</head>
+
+<body>
+    <!-- start navbar -->
+    <nav class="bg-white border-gray-200 dark:bg-gray-900 drop-shadow-sm">
+        <div class="max-w-screen-xl flex flex-wrap items-center justify-between mx-auto p-4">
+            <a href="https://flowbite.com/" class="flex items-center space-x-3 rtl:space-x-reverse">
+                <img src="assets/images/drawing-svgrepo-com.svg" class="h-8" alt="Flowbite Logo" />
+                <span class="self-center text-2xl font-semibold whitespace-nowrap text-amber-900 dark:text-white">منصة
+                    النور</span>
+            </a>
+            <div class="flex items-center md:order-2 space-x-1 md:space-x-0 rtl:space-x-reverse">
+
+                <button class="btn bg-amber-800">اشترك الآن</button>
+                <button data-collapse-toggle="navbar-language" type="button"
+                    class="inline-flex items-center p-2 w-10 h-10 justify-center text-sm text-gray-500 rounded-lg md:hidden hover:bg-amber-50 focus:outline-none focus:ring-2 focus:ring-gray-200 dark:text-gray-400 dark:hover:bg-gray-700 dark:focus:ring-gray-600"
+                    aria-controls="navbar-language" aria-expanded="false">
+                    <span class="sr-only">Open main menu</span>
+                    <svg class="w-5 h-5" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="none"
+                        viewBox="0 0 17 14">
+                        <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                            d="M1 1h15M1 7h15M1 13h15" />
+                    </svg>
+                </button>
+            </div>
+            <div class="items-center justify-between hidden w-full md:flex md:w-auto md:order-1" id="navbar-language">
+                <ul
+                    class="flex flex-col md:items-center font-medium p-4 md:p-0 mt-4 border border-gray-100 rounded-lg bg-gray-50 md:space-x-8 rtl:space-x-reverse md:flex-row md:mt-0 md:border-0 md:bg-white dark:bg-gray-800 md:dark:bg-gray-900 dark:border-gray-700">
+                    <li>
+                        <a href="index.html"
+                            class="block py-2 px-3 text-white bg-amber-800 rounded-sm md:bg-transparent md:text-amber-800 md:p-0 md:dark:text-amber-800"
+                            aria-current="page">الرئيسية</a>
+                    </li>
+                    <li>
+                        <a href="#courses"
+                            class="block py-2 px-3 md:p-0 text-gray-900 rounded-sm hover:bg-amber-50 md:hover:bg-transparent md:hover:text-amber-800 dark:text-white md:dark:hover:text-amber-800 dark:hover:bg-gray-700 dark:hover:text-white md:dark:hover:bg-transparent dark:border-gray-700">الكورسات</a>
+                    </li>
+                    <li>
+                        <a href="#categories"
+                            class="block py-2 px-3 md:p-0 text-gray-900 rounded-sm hover:bg-amber-50 md:hover:bg-transparent md:hover:text-amber-800 dark:text-white md:dark:hover:text-amber-800 dark:hover:bg-gray-700 dark:hover:text-white md:dark:hover:bg-transparent dark:border-gray-700">الخدمات</a>
+                    </li>
+                    <li>
+                        <a href="#blogs"
+                            class="block py-2 px-3 md:p-0 text-gray-900 rounded-sm hover:bg-amber-50 md:hover:bg-transparent md:hover:text-amber-800 dark:text-white md:dark:hover:text-amber-800 dark:hover:bg-gray-700 dark:hover:text-white md:dark:hover:bg-transparent dark:border-gray-700">المدونة</a>
+                    </li>
+                    <li>
+                        <a href="#"
+                            class="block py-2 px-3 md:p-0 text-gray-900 rounded-sm hover:bg-amber-50 md:hover:bg-transparent md:hover:text-amber-800 dark:text-white md:dark:hover:text-amber-800 dark:hover:bg-gray-700 dark:hover:text-white md:dark:hover:bg-transparent dark:border-gray-700">اتصل
+                            بنا</a>
+                    </li>
+                    <li class="mr-2">
+                        <button id="theme-toggle" type="button"
+                            class="text-gray-500 dark:text-gray-400   focus:outline-none   text-sm p-2.5">
+                            <svg id="theme-toggle-dark-icon" class="hidden w-5 h-5" fill="currentColor"
+                                viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M17.293 13.293A8 8 0 016.707 2.707a8.001 8.001 0 1010.586 10.586z"></path>
+                            </svg>
+                            <svg id="theme-toggle-light-icon" class="hidden w-5 h-5" fill="currentColor"
+                                viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg">
+                                <path
+                                    d="M10 2a1 1 0 011 1v1a1 1 0 11-2 0V3a1 1 0 011-1zm4 8a4 4 0 11-8 0 4 4 0 018 0zm-.464 4.95l.707.707a1 1 0 001.414-1.414l-.707-.707a1 1 0 00-1.414 1.414zm2.12-10.607a1 1 0 010 1.414l-.706.707a1 1 0 11-1.414-1.414l.707-.707a1 1 0 011.414 0zM17 11a1 1 0 100-2h-1a1 1 0 100 2h1zm-7 4a1 1 0 011 1v1a1 1 0 11-2 0v-1a1 1 0 011-1zM5.05 6.464A1 1 0 106.465 5.05l-.708-.707a1 1 0 00-1.414 1.414l.707.707zm1.414 8.486l-.707.707a1 1 0 01-1.414-1.414l.707-.707a1 1 0 011.414 1.414zM4 11a1 1 0 100-2H3a1 1 0 000 2h1z"
+                                    fill-rule="evenodd" clip-rule="evenodd"></path>
+                            </svg>
+                        </button>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    <!-- end navbar -->
+
+
+    <!-- start hero section -->
+
+
+
+
+    <section class="hero py-10 bg-amber-50 dark:bg-slate-700 dark:to-slate-600 ">
+        <div class="flex md:flex-row flex-col-reverse max-w-screen-xl mx-auto">
+            <div class="md:w-1/2 w-full hero-info flex flex-col justify-center px-4">
+                <h1 class="text-amber-900 text-4xl font-bold leading-16 mb-5 dark:text-white text-center md:text-start">
+                    منصة النور للتصميم والفنون</h1>
+                <h2
+                    class="text-amber-700 text-2xl font-bold leading-14 mb-5 mx-2 md:mx-0 text-center md:text-right dark:text-amber-500">
+                    تصوير وتعديل الصور - موشن غرافيك - تصميم واجهات المستخدم - الرسم التقليدي</h2>
+                <p class="w-[90%] m-auto md:m-0 md:w-[80%] md:text-start leading-11 dark:text-white ">
+                    منصة النور هي منصة تعليمية وُلدت من شغفٍ بالجمال، ورغبةٍ في تمكين كل مبدع من التعبير عن ذاته، وتطوير
+                    مهاراته، وتحويل شغفه إلى رسالة أو مهنة.
+
+
+                </p>
+                <div class="mt-6 flex  justify-center md:justify-start gap-4">
+                    <a class="btn" href="">تواصل معنا</a>
+                    <a class="btn" href="">اشترك الآن</a>
+                </div>
+
+            </div>
+            <div class="md:w-1/2 w-full hero-img flex md:justify-end justify-center  relative">
+
+                <img src="assets/images/hero2.png" alt="hero image" class="w-[50%]  lg:w-[70%] rounded-3xl">
+
+            </div>
+        </div>
+    </section>
+    <!-- end hero section -->
+    <!-- start features section -->
+    <section class="pt-7 pb-10 features dark:bg-slate-900">
+        <h2 class="text-center text-3xl text-amber-800 font-bold mb-4 dark:text-gray-50">أهم ما يميزنا</h2>
+        <p class="text-center w-[90%] md:w-[65%] mx-auto dark:text-white ">
+            تتميز منصة النور بتركيزها على المهارات الفنية الحديثة مثل التصميم الجرافيكي، الرسم الرقمي، وتصميم واجهات
+            المستخدم، مع محتوى تفاعلي، مشاريع تطبيقية، ومدربين محترفين</p>
+        <div class="boxes grid gap-5 mt-6 grid-cols-1 md:grid-cols-2 lg:grid-cols-4 max-w-screen-xl mx-auto p-4">
+            <div class="box text-center p-6 mb-3.5 bg-amber-50 dark:bg-slate-700 rounded-[10px] cursor-pointer hover:translate-1 transition-all ease-in-out "
+                style="box-shadow: 1px 1px 3px rgba(98, 25, 25, 0.262) , -1px -1px 3px rgba(165, 42, 42, 0.667) ;">
+                <i class="fa-solid fa-palette dark:text-gray-200 text-4xl mb-2 text-amber-900"></i>
+                <h3 class="text-2xl font-bold dark:text-white mb-2.5 text-amber-900">محتوى بصري تفاعلي</h3>
+                <p class="dark:text-gray-200">تعتمد المنصة على دروس مصوّرة، مشاريع تطبيقية، وأمثلة واقعية، مما يجعل
+                    التعلّم ممتعًا وسهل الفهم.</p>
+            </div>
+            <div class="box text-center p-6 mb-3.5 bg-amber-50 dark:bg-slate-700 rounded-[10px] cursor-pointer hover:translate-1 transition-all ease-in-out "
+                style="box-shadow: 1px 1px 3px rgba(98, 25, 25, 0.262) , -1px -1px 3px rgba(165, 42, 42, 0.667) ;">
+                <i class="fa-solid fa-user-tie  dark:text-gray-200 text-4xl mb-2 text-amber-900"></i>
+                <h3 class="text-2xl font-bold dark:text-white mb-2.5 text-amber-900">مدرّبون محترفون</h3>
+                <p class="dark:text-gray-200"> جميع الكورسات تُقدَّم على يد مصممين وفنانين ذوي خبرة، يشاركون أسرار
+                    المهنة وأدواتهم الخاصة.
+
+
+                </p>
+            </div>
+            <div class="box text-center p-6 mb-3.5 bg-amber-50 dark:bg-slate-700 rounded-[10px] cursor-pointer hover:translate-1 transition-all ease-in-out "
+                style="box-shadow: 1px 1px 3px rgba(98, 25, 25, 0.262) , -1px -1px 3px rgba(165, 42, 42, 0.667) ;">
+                <i class="fa-solid fa-book  dark:text-gray-200 text-4xl mb-2 text-amber-900"></i>
+                <h3 class="text-2xl font-bold dark:text-white mb-2.5 text-amber-900"> مسارات تعليمية مخصصة </h3>
+                <p class="dark:text-gray-200"> سواء كنت مبتدئًا أو محترفًا، تبني المنصة لك خطة تعليمية تناسب مستواك
+                    وطموحك الفني.
+
+
+
+                </p>
+            </div>
+            <div class="box text-center   p-6 mb-3.5 bg-amber-50 dark:bg-slate-700 rounded-[10px] cursor-pointer hover:translate-1 transition-all ease-in-out "
+                style="box-shadow: 1px 1px 3px rgba(98, 25, 25, 0.262) , -1px -1px 3px rgba(165, 42, 42, 0.667) ;">
+                <i class="fa-solid fa-earth-europe text-amber-900 dark:text-gray-200 text-4xl mb-2"></i>
+                <h3 class="text-2xl font-bold dark:text-white mb-2.5 text-amber-900 text-amber-900">مجتمع إبداعي داعم
+                    ومتفاعل </h3>
+                <p class="dark:text-gray-200">
+                    توفر المنصة مساحة لتبادل الأعمال، تلقي النقد البنّاء، والمشاركة في تحديات فنية شهرية تُحفّز الإبداع.
+                </p>
+            </div>
+
+
+        </div>
+    </section>
+    <!-- end features section -->
+    <!-- start catiories section -->
+    <section class="bg-amber-50 dark:bg-slate-700 pt-7 pb-10" id="categories">
+        <h2 class="text-center text-3xl text-amber-800 font-bold mb-4 dark:text-gray-50">أنواع الكورسات المتوفرة </h2>
+        <p class="text-center w-[90%] md:w-[65%] mx-auto dark:text-white ">
+            في منصة النور، نؤمن بأن الإبداع له وجوه متعددة، لذلك نوفر مجموعة متنوعة من الكورسات التي تغطي مختلف مجالات
+            الفنون والتصميم.</p>
+        <div class="categores max-w-screen-xl mx-auto grid gap-4 grid-cols-1 lg:grid-cols-4 md:grid-cols-3 mt-10 p-3.5">
+            <div
+                class="category-course flex items-center justify-between dark:bg-slate-900 bg-amber-100 p-2 rounded-md  cursor-pointer hover:translate-1 transition-all ease-in-out mx-4">
+                <h3 class=" font-bold  dark:text-gray-200">التصميم الجرافيكي</h3>
+                <img class="rounded-full border w-[60px] h-[60px] object-cover border-amber-600"
+                    src="assets/images/p1.jpg" alt="category image">
+            </div>
+            <div
+                class="category-course flex items-center justify-between dark:bg-slate-900 bg-amber-100 p-2 rounded-md  cursor-pointer hover:translate-1 transition-all ease-in-out mx-4">
+                <h3 class=" font-bold  dark:text-gray-200">الرسم الرقمي والتقليدي</h3>
+                <img class="rounded-full border w-[60px] h-[60px] object-cover border-amber-600"
+                    src="assets/images/p2.jpg" alt="category image">
+            </div>
+            <div
+                class="category-course flex items-center justify-between dark:bg-slate-900 bg-amber-100 p-2 rounded-md  cursor-pointer hover:translate-1 transition-all ease-in-out mx-4">
+                <h3 class=" font-bold  dark:text-gray-200">تصميم الشعارات والهويات البصرية</h3>
+                <img class="rounded-full border w-[60px] h-[60px] object-cover border-amber-600"
+                    src="assets/images/p3.jpg" alt="category image">
+            </div>
+            <div
+                class="category-course flex items-center justify-between dark:bg-slate-900 bg-amber-100 p-2 rounded-md  cursor-pointer hover:translate-1 transition-all ease-in-out mx-4">
+                <h3 class=" font-bold  dark:text-gray-200">الموشن جرافيك والتحريك</h3>
+                <img class="rounded-full border w-[60px] h-[60px] object-cover border-amber-600"
+                    src="assets/images/p4.avif" alt="category image">
+            </div>
+            <div
+                class="category-course flex items-center justify-between dark:bg-slate-900 bg-amber-100 p-2 rounded-md  cursor-pointer hover:translate-1 transition-all ease-in-out mx-4">
+                <h3 class=" font-bold  dark:text-gray-200">تصميم واجهات وتجربة المستخدم (UI/UX)</h3>
+                <img class="rounded-full border w-[60px] h-[60px] object-cover border-amber-600"
+                    src="assets/images/p55.jpg" alt="category image">
+            </div>
+            <div
+                class="category-course flex items-center justify-between dark:bg-slate-900 bg-amber-100 p-2 rounded-md  cursor-pointer hover:translate-1 transition-all ease-in-out mx-4">
+                <h3 class=" font-bold  dark:text-gray-200">التصوير الفوتوغرافي وتعديل الصور</h3>
+                <img class="rounded-full border w-[60px] h-[60px] object-cover border-amber-600"
+                    src="assets/images/p66.jpg" alt="category image">
+            </div>
+            <div
+                class="category-course flex items-center justify-between dark:bg-slate-900 bg-amber-100 p-2 rounded-md  cursor-pointer hover:translate-1 transition-all ease-in-out mx-4">
+                <h3 class=" font-bold  dark:text-gray-200">تصميم الأزياء والرسم الفني</h3>
+                <img class="rounded-full border w-[60px] h-[60px] object-cover border-amber-600"
+                    src="assets/images/p77.jpg" alt="category image">
+            </div>
+            <div
+                class="category-course flex items-center justify-between dark:bg-slate-900 bg-amber-100 p-2 rounded-md  cursor-pointer hover:translate-1 transition-all ease-in-out mx-4">
+                <h3 class=" font-bold  dark:text-gray-200">فن الخط العربي والزخرفة الإسلامية</h3>
+                <img class="rounded-full border w-[60px] h-[60px] object-cover border-amber-600"
+                    src="assets/images/p88.webp" alt="category image">
+            </div>
+        </div>
+    </section>
+    <!-- end catiories section -->
+    <!-- start about us section -->
+    <section class="py-[75px] dark:bg-slate-900">
+        <div class="grid  md:grid-cols-2 max-w-screen-xl mx-auto">
+            <div class="about-right">
+                <h2 class="text-center md:text-right text-3xl font-bold text-amber-800 dark:text-gray-50 mb-5 ">لماذا
+                    عليك اختيار منصتنا ؟
+                </h2>
+                <p class="text-center  md:text-right w-[90%] leading-8 mb-6 dark:text-white m-auto md:mr-0">
+                    إذا كنت تحمل شغفًا للفن، أو حلمًا بأن تصنع شيئًا يُعبّر عنك، فـ"النور" هي بوابتك. هنا، لا تتعلّم
+                    فقط، بل تُنير موهبتك، وتكتشف أسلوبك الخاص، وتبني مهارة تفتح لك أبواب العمل والتميز.
+                    انضم الآن إلى مجتمع من المبدعين، وتعلّم على يد محترفين، وابدأ بصنع أعمال تُلهم وتُبهر.
+                    موهبتك تستحق أن تُرى… دع النور يُظهرها.
+                </p>
+                <ul class="flex flex-col items-center md:items-start">
+                    <li class="bg-amber-50 w-[80%] md:w-[70%] p-2.5 mb-5 rounded-[8px]">
+                        <i class="fa-solid fa-star-of-life text-xl text-amber-900"></i>
+                        <span class="text-xl">تخصص دقيق في الفنون والتصميم</span>
+                    </li>
+                    <li class="bg-amber-50 w-[80%] md:w-[70%] p-2.5 mb-5 rounded-[8px]">
+                        <i class="fa-solid fa-star-of-life text-xl text-amber-900"></i>
+                        <span class="text-xl">مدرّبون فنانون بخبرة واقعية</span>
+                    </li>
+                    <li class="bg-amber-50 w-[80%] md:w-[70%] p-2.5 mb-5 rounded-[8px]">
+                        <i class="fa-solid fa-star-of-life text-xl text-amber-900"></i>
+                        <span class="text-xl">مشاريع تطبيقية وشهادات احترافية</span>
+                    </li>
+                    <li class="bg-amber-50 w-[80%] md:w-[70%] p-2.5 mb-5 rounded-[8px]">
+                        <i class="fa-solid fa-star-of-life text-xl text-amber-900"></i>
+                        <span class="text-xl">مجتمع داعم وتفاعلي</span>
+                    </li>
+                </ul>
+                <button class="bg-amber-900 mr-[40px] md:mr-0 py-3  px-5 rounded-md text-white cursor-pointer">المزيد من
+                    التفاصيل</button>
+            </div>
+            <div class="hidden about-left md:grid grid-cols-2 gap-2">
+                <img src="assets/images/con1.svg" alt="" class="rounded-3xl">
+                <img class="mt-[125px] rounded-3xl" src="assets/images/con2.jpg" alt="">
+            </div>
+
+        </div>
+    </section>
+    <!-- end about us section -->
+    <!-- start courses section -->
+    <section class="all-courses bg-amber-50 dark:bg-slate-700 pt-7 pb-10" id="courses">
+        <h2 class="text-center text-3xl text-amber-800 font-bold mb-4 dark:text-gray-50"> الكورسات المتوفرة </h2>
+        <p class="text-center w-[90%] md:w-[65%] mx-auto dark:text-white ">
+            في منصة النور، نؤمن بأن الإبداع لا يُحد، لذلك صممنا مجموعة متنوعة من الكورسات التي تغطي أهم مجالات الفنون
+            والتصميم. سواء كنت هاويًا يخطو أولى خطواته، أو محترفًا يسعى لتطوير أدواته، ستجد هنا ما يلهمك ويصقل مهاراتك.
+        </p>
+        <div class="swiper max-w-screen-xl mx-auto">
+
+            <div class="courses  mt-8    swiper-wrapper">
+                <div
+                    class="course swiper-slide  relative bg-white dark:bg-slate-900 rounded-md overflow-hidden hover:translate-1 transition-all ease-in-out cursor-pointer">
+                    <div
+                        class="absolute top-[5px] right-[5px] bg-amber-900 dark:bg-amber-800 px-2 py-1 rounded-md text-white">
+                        رسم تقليدي</div>
+                    <div class="course-img w-full h-[200px]">
+                        <img class="w-full h-full object-cover" src="assets/images/course1 (1).jpg" alt="">
+                    </div>
+                    <div class="course-info p-2">
+                        <h3 class="text-xl text-center my-3 font-bold text-slate-700 dark:text-gray-200">كورس الرسم
+                            التقليدي
+                        </h3>
+                        <p class="text-center text-slate-700 dark:text-gray-200 ">
+                            من تقنيات الرسم اليدوي إلى الرسم باستخدام الأجهزة اللوحية والبرامج الحديثة.
+                        </p>
+                        <div class="price flex text-slate-700 dark:text-gray-200 mt-8 justify-between mt-8 text-xl">
+                            <div>
+                                <span>السعر :</span>
+                                <span class="line-through">150 $</span>
+                            </div>
+                            <span>100 $</span>
+                        </div>
+                        <a href="single-course.html"
+                            class="block text-center bg-amber-800 dark:bg-amber-800 rounded-md px-5 py-3 text-white w-full mt-3">تفاصيل
+                            الكورس</a>
+                    </div>
+                </div>
+                <div
+                    class="course swiper-slide relative bg-white dark:bg-slate-900 rounded-md overflow-hidden hover:translate-1 transition-all ease-in-out cursor-pointer">
+                    <div
+                        class="absolute top-[5px] right-[5px] bg-amber-800 dark:bg-amber-800 px-2 py-1 rounded-md text-white">
+                        تصميم شعارات</div>
+                    <div class="course-img w-full h-[200px]">
+                        <img class="w-full h-full object-cover" src="assets/images/course1 (1).svg" alt="">
+                    </div>
+                    <div class="course-info p-2">
+                        <h3 class="text-xl text-center my-3 font-bold text-slate-700 dark:text-gray-200">كورس تصميم
+                            الشعارات
+                        </h3>
+                        <p class="text-center text-slate-700 dark:text-gray-200 ">
+                            ابتكار شعارات احترافية وبناء هوية متكاملة للعلامات التجارية.</p>
+                        <div class="price flex text-slate-700 dark:text-gray-200 mt-8 justify-between mt-8 text-xl">
+                            <div>
+                                <span>السعر :</span>
+                                <span class="line-through">250 $</span>
+                            </div>
+                            <span>150 $</span>
+                        </div>
+                        <a href="single-course.html"
+                            class="block text-center bg-amber-800 rounded-md px-5 py-3 text-white w-full mt-3">تفاصيل
+                            الكورس</a>
+                    </div>
+                </div>
+                <div
+                    class="course swiper-slide relative bg-white dark:bg-slate-900 rounded-md overflow-hidden hover:translate-1 transition-all ease-in-out cursor-pointer">
+                    <div class="absolute top-[5px] right-[5px] bg-amber-800 px-2 py-1 rounded-md text-white">
+                        تصوير فوتوغرافي</div>
+                    <div class="course-img w-full h-[200px]">
+                        <img class="w-full h-full object-cover" src="assets/images/course1 (1).webp" alt="">
+                    </div>
+                    <div class="course-info p-2">
+                        <h3 class="text-xl text-center my-3 font-bold text-slate-700 dark:text-gray-200">كورس التصوير
+                            الفوتوغرافي
+                        </h3>
+                        <p class="text-center text-slate-700 dark:text-gray-200 ">
+                            تقنيات التصوير، الإضاءة، التكوين، والتعديل الاحترافي باستخدام Lightroom وPhotoshop. </p>
+                        <div class="price flex text-slate-700 dark:text-gray-200 mt-8 justify-between mt-8 text-xl">
+                            <div>
+                                <span>السعر :</span>
+                                <span class="line-through">170 $</span>
+                            </div>
+                            <span>150 $</span>
+                        </div>
+                        <a href="single-course.html"
+                            class="block text-center bg-amber-800 rounded-md px-5 py-3 text-white w-full mt-3">تفاصيل
+                            الكورس</a>
+                    </div>
+                </div>
+                <div
+                    class="course swiper-slide relative bg-white dark:bg-slate-900 rounded-md overflow-hidden hover:translate-1 transition-all ease-in-out cursor-pointer">
+                    <div class="absolute top-[5px] right-[5px] bg-amber-800 px-2 py-1 rounded-md text-white">
+                        غرافيك ديزاين</div>
+                    <div class="course-img w-full h-[200px]">
+                        <img class="w-full h-full object-cover" src="assets/images/course1 (2).jpg" alt="">
+                    </div>
+                    <div class="course-info p-2">
+                        <h3 class="text-xl text-center my-3 font-bold text-slate-700 dark:text-gray-200"> كورس غرافيك
+                            ديزاين
+                        </h3>
+                        <p class="text-center text-slate-700 dark:text-gray-200 ">
+                            تعلم أساسيات التصميم، الألوان، التكوين، واستخدام أدوات مثل Photoshop وIllustrator. </p>
+                        <div class="price flex text-slate-700 dark:text-gray-200 mt-8 justify-between mt-8 text-xl">
+                            <div>
+                                <span>السعر :</span>
+                                <span class="line-through">250 $</span>
+                            </div>
+                            <span>150 $</span>
+                        </div>
+                        <a href="single-course.html"
+                            class="block text-center bg-amber-800 rounded-md px-5 py-3 text-white w-full mt-3">تفاصيل
+                            الكورس</a>
+                    </div>
+                </div>
+                <div
+                    class="course swiper-slide relative bg-white dark:bg-slate-900 rounded-md overflow-hidden hover:translate-1 transition-all ease-in-out cursor-pointer">
+                    <div class="absolute top-[5px] right-[5px] bg-amber-800 px-2 py-1 rounded-md text-white">
+                        موشن غرافيك</div>
+                    <div class="course-img w-full h-[200px]">
+                        <img class="w-full h-full object-cover" src="assets/images/course1 (3).jpg" alt="">
+                    </div>
+                    <div class="course-info p-2">
+                        <h3 class="text-xl text-center my-3 font-bold text-slate-700 dark:text-gray-200"> كورس الموشن
+                            غرافيك
+                        </h3>
+                        <p class="text-center text-slate-700 dark:text-gray-200 ">
+                            تصميم فيديوهات متحركة باستخدام After Effects وغيرها، </p>
+                        <div class="price flex text-slate-700 dark:text-gray-200 mt-8 justify-between mt-8 text-xl">
+                            <div>
+                                <span>السعر :</span>
+                                <span class="line-through">250 $</span>
+                            </div>
+                            <span>150 $</span>
+                        </div>
+                        <a href="single-course.html"
+                            class="block text-center bg-amber-800 rounded-md px-5 py-3 text-white w-full mt-3">تفاصيل
+                            الكورس</a>
+                    </div>
+                </div>
+                <div
+                    class="course swiper-slide relative bg-white dark:bg-slate-900 rounded-md overflow-hidden hover:translate-1 transition-all ease-in-out cursor-pointer">
+                    <div class="absolute top-[5px] right-[5px] bg-amber-800 px-2 py-1 rounded-md text-white">
+                        تصميم واجهات المستخدم</div>
+                    <div class="course-img w-full h-[200px]">
+                        <img class="w-full h-full object-cover" src="assets/images/course1 (4).jpg" alt="">
+                    </div>
+                    <div class="course-info p-2">
+                        <h3 class="text-xl text-center my-3 font-bold text-slate-700 dark:text-gray-200"> كورس تصميم
+                            واجهات وتجربة المستخدم
+                        </h3>
+                        <p class="text-center text-slate-700 dark:text-gray-200 ">
+                            إنشاء واجهات رقمية جذابة وسهلة الاستخدام.
+                        </p>
+                        <div class="price flex text-slate-700 dark:text-gray-200 mt-8 justify-between mt-8 text-xl">
+                            <div>
+                                <span>السعر :</span>
+                                <span class="line-through">250 $</span>
+                            </div>
+                            <span>150 $</span>
+                        </div>
+                        <a href="single-course.html"
+                            class="block text-center bg-amber-800 rounded-md px-5 py-3 text-white w-full mt-3">تفاصيل
+                            الكورس</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="flex flex-row gap-2 justify-center items-center">
+                <div class="btn-controls flex justify-center items-center gap-4 mt-6">
+                    <div
+                        class="btn-next w-[40px] h-[40px] rounded-full flex items-center justify-center bg-amber-900 dark:bg-slate-900 text-white cursor-pointer">
+                        <i class="fa-solid fa-circle-left text-xl"></i>
+                    </div>
+                </div>
+                <div class="btn-controls flex justify-center items-center gap-4 mt-6">
+                    <div
+                        class="btn-prev w-[40px] h-[40px] rounded-full flex items-center justify-center bg-amber-900 dark:bg-slate-900 text-white cursor-pointer">
+                        <i class="fa-solid fa-circle-right text-xl"></i>
+                    </div>
+                </div>
+            </div>
+
+
+
+        </div>
+    </section>
+    <!-- end courses section -->
+    <!-- start faq section -->
+    <section class=" dark:bg-slate-900 pt-7 pb-10">
+
+        <h2 class="text-center text-3xl text-amber-800 font-bold mb-4 dark:text-gray-50">الأسئلة الأكثر شيوعاً</h2>
+        <p class="text-center w-[90%] md:w-[65%] mx-auto dark:text-white"> 
+            لأننا نؤمن بأن وضوح التفاصيل هو أول خطوة نحو تجربة تعليمية مريحة، جمعنا لك أبرز الأسئلة التي قد تخطر في بالك حول التسجيل، الكورسات، الشهادات، وطرق الدفع. تصفّح هذا القسم لتجد إجابات وافية تساعدك على بدء رحلتك بثقة واطمئنان. وإن لم تجد ما تبحث عنه، يسعدنا دائمًا تواصلك معنا مباشرة.</p>
+        <div
+            class="max-w-screen-xl mx-auto mt-10 p-4 main-faq grid md:grid-cols-2 gap-4 grid-cols-1 items-center md:p-0 ">
+            <div class="faq-info">
+
+                <div id="accordion-color" data-accordion="collapse"
+                    data-active-classes="bg-amber-50 dark:bg-slate-500 text-amber-900 dark:text-amber-900">
+                    <h2 id="accordion-color-heading-1">
+                        <button type="button"
+                            class="flex items-center justify-between w-full p-5 font-medium rtl:text-right text-amber-900 border  border-gray-200 rounded-t-xl   dark:border-gray-300 mb-1 dark:text-gray-100   gap-3"
+                            data-accordion-target="#accordion-color-body-1" aria-expanded="true"
+                            aria-controls="accordion-color-body-1">
+                            <span>ما هي الدورات التي تقدمها منصة النور ؟</span>
+                            <svg data-accordion-icon class="w-3 h-3 rotate-180 shrink-0" aria-hidden="false"
+                                xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 10 6">
+                                <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"
+                                    stroke-width="2" d="M9 5 5 1 1 5" />
+                            </svg>
+                        </button>
+                    </h2>
+                    <div id="accordion-color-body-1"
+                        class="hidden bg-gray-50 mb-1  border-gray-200 dark:border-none"
+                        aria-labelledby="accordion-color-heading-1">
+                        <div class="p-5 border border-gray-200 dark:border-gray-700 dark:bg-gray-900">
+                            <p class="mb-2 text-gray-500 dark:text-gray-400">
+                               
+                              الرسم التقليدي والرقمي، إلى تصميم الشعارات والهويات البصرية، مرورًا بـالموشن جرافيك، تصميم واجهات المستخدم (UI/UX)، والتصوير الفوتوغرافي، 
+                            </p>
+                        </div>
+                    </div>
+                    <h2 id="accordion-color-heading-2">
+                        <button type="button"
+                            class="flex items-center justify-between w-full p-5 font-medium rtl:text-right text-gray-500 border  border-gray-200 rounded-t-xl   dark:border-gray-300 mb-1 dark:text-gray-100   gap-3"
+                            data-accordion-target="#accordion-color-body-2" aria-expanded="false"
+                            aria-controls="accordion-color-body-2">
+                            <span>كيف يمكنني التسجيل في المنصة؟  </span>
+                            <svg data-accordion-icon class="w-3 h-3 rotate-180 shrink-0" aria-hidden="true"
+                                xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 10 6">
+                                <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"
+                                    stroke-width="2" d="M9 5 5 1 1 5" />
+                            </svg>
+                        </button>
+                    </h2>
+                    <div id="accordion-color-body-2"
+                        class="hidden bg-gray-50 mb-1 border-b-1 border-gray-200  dark:border-none"
+                        aria-labelledby="accordion-color-heading-2">
+                        <div class="p-5 border  border-gray-200 dark:border-gray-700 dark:bg-gray-900">
+                            <p class="mb-2 text-gray-500 dark:text-gray-400">
+                              يمكنك التسجيل بسهولة عبر الضغط على زر "إنشاء حساب" في الصفحة الرئيسية، ثم إدخال بياناتك الأساسية واختيار الكورسات التي ترغب بها.
+                            </p>
+                        </div>
+                    </div>
+                    <h2 id="accordion-color-heading-3">
+                        <button type="button"
+                            class="flex items-center justify-between w-full p-5 font-medium rtl:text-right text-amber-900 border  border-gray-200 rounded-t-xl   dark:border-gray-300 mb-1 dark:text-gray-100 gap-3"
+                            data-accordion-target="#accordion-color-body-3" aria-expanded="true"
+                            aria-controls="accordion-color-body-3">
+                            <span>هل أحصل على شهادة بعد إتمام الكورس؟</span>
+                            <svg data-accordion-icon class="w-3 h-3 rotate-180 shrink-0" aria-hidden="false"
+                                xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 10 6">
+                                <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"
+                                    stroke-width="2" d="M9 5 5 1 1 5" />
+                            </svg>
+                        </button>
+                    </h2>
+                    <div id="accordion-color-body-3"
+                        class="hidden bg-gray-50 mb-1 border-b-1 border-gray-200  dark:border-none"
+                        aria-labelledby="accordion-color-heading-3">
+                        <div class="p-5 border  border-gray-200 dark:border-gray-700 dark:bg-gray-900">
+                            <p class="mb-2 text-gray-500 dark:text-gray-400">
+                             بالتأكيد! بعد إتمام الكورس واجتياز التقييمات النهائية، تحصل على شهادة إلكترونية معتمدة من منصة النور.
+
+                            </p>
+                        </div>
+                    </div>
+                    <h2 id="accordion-color-heading-4">
+                        <button type="button"
+                            class="flex items-center justify-between w-full p-5 font-medium rtl:text-right text-gray-500 border  border-gray-200 rounded-t-xl   dark:border-gray-300 mb-1 dark:text-gray-100 gap-3"
+                            data-accordion-target="#accordion-color-body-4" aria-expanded="true"
+                            aria-controls="accordion-color-body-4">
+                            <span>هل الكورسات مناسبة للمبتدئين؟</span>
+                            <svg data-accordion-icon class="w-3 h-3 rotate-180 shrink-0" aria-hidden="true"
+                                xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 10 6">
+                                <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"
+                                    stroke-width="2" d="M9 5 5 1 1 5" />
+                            </svg>
+                        </button>
+                    </h2>
+                    <div id="accordion-color-body-4"
+                        class="hidden bg-gray-50 mb-1 border-b-1 border-gray-200  dark:border-none"
+                        aria-labelledby="accordion-color-heading-4">
+                        <div class="p-5 border  border-gray-200 dark:border-gray-700 dark:bg-gray-900">
+                            <p class="mb-2 text-gray-500 dark:text-gray-400">
+                              
+                               نعم، جميع الكورسات مصممة لتناسب مختلف المستويات، مع محتوى تمهيدي للمبتدئين ومسارات متقدمة للمحترفين.
+                            </p>
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+            <div class="faq-img flex justify-center items-end">
+                <img width="80%" class="rounded-4xl" src="assets/images/con3.jpg" alt="">
+            </div>
+        </div>
+
+    </section>
+    <!-- end faq section -->
+
+
+    <!-- start blog section -->
+    <section class="all-blogs bg-amber-50 dark:bg-slate-700 pt-7 pb-10" id="blogs">
+        <h2 class="text-center text-3xl text-amber-800 font-bold mb-4 dark:text-gray-50">أحدث الأخبار التقنية </h2>
+        <p class="text-center w-[90%] md:w-[65%] mx-auto dark:text-white">منصة النور هي منصة تعليمية متطورة توفر
+            المنصة بيئة تفاعلية تساهم في تطوير الكفاءات وتحقيق النجاح المهني</p>
+        <div class="blogs gap-5 mt-8 grid grid-cols-1 md:grid-cols-3 lg:grid-cols-4 max-w-screen-xl mx-auto">
+            <div
+                class="course relative bg-white dark:bg-slate-900 rounded-md overflow-hidden hover:translate-1 transition-all ease-in-out cursor-pointer">
+                
+                <div class="course-img w-full h-[200px]">
+                    <img class="w-full h-full object-cover" src="assets/images/blogs/blog1.jpg" alt="">
+                </div>
+                <div class="course-info p-2">
+                    <h3 class="text-xl text-center my-3 font-bold text-slate-700 dark:text-gray-200"> كيف تبني بورتفوليو احترافي
+                    </h3>
+                    <p class="text-center text-slate-700 dark:text-gray-200 ">نصائح عمليو لتجهيز ملف أعمال يعرض المهارات المكتسبة 
+                    <div class="auth flex text-slate-700 dark:text-gray-200 mt-8 justify-start gap-3 mt-8 text-xl">
+
+                        <img src="assets/images/p4.avif" style="width: 50px; height: 50px;"
+                            class="object-cover rounded-full" alt="">
+                        <div>
+                            <h3>محمد الخالد</h3>
+                            <span class="text-[13px]">Aug.22.2025</span>
+                        </div>
+
+                    </div>
+                    <a href="single-post.html"
+                        class=" text-center bg-amber-800 rounded-md px-5 py-3 block text-white w-full mt-3">اقرأ
+                        المزيد
+                    </a>
+                </div>
+            </div>
+            <div
+                class="course relative bg-white dark:bg-slate-900 rounded-md overflow-hidden hover:translate-1 transition-all ease-in-out cursor-pointer">
+                
+                <div class="course-img w-full h-[200px]">
+                    <img class="w-full h-full object-cover" src="assets/images/blogs/blog2.png" alt="">
+                </div>
+                <div class="course-info p-2">
+                    <h3 class="text-xl text-center my-3 font-bold text-slate-700 dark:text-gray-200">رحلة مصمم
+                    </h3>
+                    <p class="text-center text-slate-700 dark:text-gray-200 "> 
+                        قصة واقعية عن أحد المتعلمين في المنصة كيف بدأ وماذا تعلم </p>
+                    <div class="auth flex text-slate-700 dark:text-gray-200 mt-8 justify-start gap-3 mt-8 text-xl">
+
+                        <img src="assets/images/p3.jpg" style="width: 50px; height: 50px;"
+                            class="object-cover rounded-full" alt="">
+                        <div>
+                            <h3>هدى المصري</h3>
+                            <span class="text-[13px]">Aug.22.2020</span>
+                        </div>
+
+                    </div>
+                    <a href="single-post.html"
+                        class=" text-center bg-amber-800 rounded-md px-5 py-3 block text-white w-full mt-3">اقرأ
+                        المزيد
+                    </a>
+                </div>
+            </div>
+            <div
+                class="course relative bg-white dark:bg-slate-900 rounded-md overflow-hidden hover:translate-1 transition-all ease-in-out cursor-pointer">
+                
+                <div class="course-img w-full h-[200px]">
+                    <img class="w-full h-full object-cover" src="assets/images/blogs/blog3.jpg" alt="">
+                </div>
+                <div class="course-info p-2">
+                    <h3 class="text-xl text-center my-3 font-bold text-slate-700 dark:text-gray-200"> كيف تختار الكورس المناسب لك 
+                    </h3>
+                    <p class="text-center text-slate-700 dark:text-gray-200 ">
+                        دليل مبسط يساعد الزائر على اختيار الكورس الأنسب له حسب اهتمامه</p>
+                    <div class="auth flex text-slate-700 dark:text-gray-200 mt-8 justify-start gap-3 mt-8 text-xl">
+
+                        <img src="assets/images/p2.jpg" style="width: 50px; height: 50px;"
+                            class="object-cover rounded-full" alt="">
+                        <div>
+                            <h3>خالد الأحمد</h3>
+                            <span class="text-[13px]">Aug.22.2025</span>
+                        </div>
+
+                    </div>
+                    <a href="single-post.html"
+                        class=" text-center bg-amber-800 rounded-md px-5 py-3 block text-white w-full mt-3">اقرأ
+                        المزيد
+                    </a>
+                </div>
+            </div>
+            <div
+                class="course relative bg-white dark:bg-slate-900 rounded-md overflow-hidden hover:translate-1 transition-all ease-in-out cursor-pointer">
+                
+                <div class="course-img w-full h-[200px]">
+                    <img class="w-full h-full object-cover" src="assets/images/blogs/blog4.png" alt="">
+                </div>
+                <div class="course-info p-2">
+                    <h3 class="text-xl text-center my-3 font-bold text-slate-700 dark:text-gray-200"> أخطاء شائعة يرتكبها المبتدئين  
+                    </h3>
+                    <p class="text-center text-slate-700 dark:text-gray-200 ">  
+                        مقال تعليمي بسيط يوضح تجنب الوقوع بالأخطاء</p>
+                    <div class="auth flex text-slate-700 dark:text-gray-200 mt-8 justify-start gap-3 mt-8 text-xl">
+
+                        <img src="assets/images/p1.jpg" style="width: 50px; height: 50px;"
+                            class="object-cover rounded-full" alt="">
+                        <div>
+                            <h3>هيا الحج</h3>
+                            <span class="text-[13px]">Aug.22.2025</span>
+                        </div>
+
+                    </div>
+                    <a href="single-post.html"
+                        class=" text-center bg-amber-800 rounded-md px-5 py-3 block text-white w-full mt-3">اقرأ
+                        المزيد
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- end blog section -->
+    <!-- start newsletter section -->
+    <section class="  newsletter pt-7 pb-10 dark:bg-slate-900">
+        <div class="grid grid-cols-1 gap-4 items-center md:grid-cols-2 p-5 md:p-0 max-w-screen-xl m-auto">
+            <div class="news-info">
+                <h2 class=" text-4xl text-center md:text-right font-bold text-amber-800 dark:text-gray-200 mb-5">النشرة
+                    البريدية</h2>
+                <p class=" w-[90%] text-center md:text-right dark:text-gray-200">اشترك في النشرة البريدية واحصل على كافة
+                    المعلومات التقنية التي نقدمها</p>
+            </div>
+            <div class="news-form flex items-center ">
+                <form action="" class="flex w-full gap-2">
+                    <input class="grow border border-gray-200 px-3 rounded-[6px] dark:placeholder:text-gray-200"
+                        type="text" placeholder="أدخل البريد الالكتروني للاشتراك">
+                    <button class="btn">اشترك الآن</button>
+                </form>
+            </div>
+        </div>
+    </section>
+    <!-- end newsletter section -->
+
+
+    <!-- start footer section -->
+    <footer class="relative bg-slate-700  pt-7 pb-10  border-t-amber-800  border-[5px]"
+        style="background-image: url('./assets/images/footer-bg.png');background-position: center; background-repeat: no-repeat; background-size: contain;">
+        <div class="absolute z-10 w-full h-full top-0 bg-[#00000074]"></div>
+        <div
+            class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 p-3 pt-[35px] z-20 relative max-w-screen-xl m-auto gap-5 md:gap-0">
+            <div class="f-section">
+                <h3 class="text-2xl font-bold text-gray-200 mb-5">منصة النور</h3>
+                <p class="text-gray-200 leading-9 w-[80%]">هي منصة تعليمية متطورة توفر
+                    منصة النور هي منصة تعليمية وُلدت من شغفٍ بالجمال، ورغبةٍ في تمكين كل مبدع من التعبير عن ذاته، وتطوير مهاراته، وتحويل شغفه إلى رسالة أو مهنة.</p>
+            </div>
+            <div class="s-section">
+                <h3 class="text-2xl font-bold text-gray-200 mb-5">أهم الروابط</h3>
+                <ul class="flex flex-col gap-2">
+                    <li><a class="text-white" href="">الرئيسية</a></li>
+                    <li><a class="text-white" href="">اتصل بنا</a></li>
+                    <li><a class="text-white" href="">الكورسات</a></li>
+                    <li><a class="text-white" href="">المدونة</a></li>
+                    <li><a class="text-white" href="">حول المنصة</a></li>
+                </ul>
+
+
+            </div>
+            <div class="t-section">
+                <h3 class="text-2xl font-bold text-gray-200 mb-5">أهم الكورسات</h3>
+                <ul class="flex flex-col gap-2">
+                    <li><a class="text-white" href="">غرافيك ديزاين</a></li>
+                    <li><a class="text-white" href="">تصوير فوتوغرافي</a></li>
+                    <li><a class="text-white" href=""> موشن غرافيك</a></li>
+                    <li><a class="text-white" href=""> رسم تقليدي</a></li>
+                    <li><a class="text-white" href="">تصميم واجهات المستخدم</a></li>
+                </ul>
+            </div>
+            <div class="fo-section">
+                <h3 class="text-2xl font-bold text-gray-200 mb-5">النشرة البريدية</h3>
+                <form action="" class="flex flex-col gap-3">
+                    <input
+                        class=" border h-10 border-gray-200 px-[20px] py-[4px] rounded-[6px] placeholder:text-gray-50 caret-gray-200"
+                        type="text" placeholder="أدخل البريد الالكتروني للاشتراك">
+                    <button class="btn">اشترك الآن</button>
+                </form>
+            </div>
+        </div>
+        <div
+            class="max-w-screen-xl mx-auto flex flex-col md:flex-row items-center  justify-between relative z-20  border-t-[1px] border-gray-600 py-[25px]">
+            <p class="text-gray-200">كافة الحقوق محفوظة لمنصة النور</p>
+            <p class="text-gray-200">تمت برمجة الموقع من قبل هيا الحج</p>
+        </div>
+    </footer>
+    <!-- end footer section -->
+
+    <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+    <script src="https://unpkg.com/scrollreveal@4.0.0/dist/scrollreveal.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/flowbite@3.1.2/dist/flowbite.min.js"></script>
+    <script src="assets/js/script.js"></script>
+</body>
+
+</html>
